@@ -4,7 +4,7 @@ pipeline{
         stage("compile"){
             sh 'javac test.java'
         }
-         stage("run"){
+         stage("run"){ 
             sh 'java test'
         }
     }
