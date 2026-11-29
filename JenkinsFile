@@ -12,4 +12,12 @@ pipeline {
             }
         }
     }
+    post{
+         always{
+            sh 'echo "Build always!"'
+        }
+        success{
+            sh 'echo "Build Success!"'
+        }
+    }
 }
